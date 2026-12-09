@@ -100,3 +100,4 @@ git clone https://github.com/Iankulani/blue-bear-v1.git
 
 # Star History
 
+[![Star History Chart](https://api.star-history.com/svg?repos=Iankulani/blue-bear-v1&type=Date)](https://star-history.com/#Iankulani/blue-bear-v1&Date)
