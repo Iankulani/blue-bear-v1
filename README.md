@@ -1,5 +1,8 @@
 # blue-bear-v1
 
+<img width="360" height="360" alt="7f5ea74c-2b88-4206-8bb1-8f0c98711277" src="https://github.com/user-attachments/assets/ef9c307c-2c9f-4159-9d18-bac9d48fc420" />
+
+
 [![GitHub stars](https://img.shields.io/github/stars/Iankulani/blue-bear-v1?style=for-the-badge&logo=github)](https://github.com/Iankulani/blue-bear-v1/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Iankulani/blue-bear-v1?style=for-the-badge&logo=github)](https://github.com/Iankulani/blue-bear-v1/network)
 [![GitHub watchers](https://img.shields.io/github/watchers/Iankulani/blue-bear-v1?style=for-the-badge&logo=github)](https://github.com/Iankulani/blue-bear-v1/watchers)
