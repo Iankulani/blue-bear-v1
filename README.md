@@ -1,5 +1,8 @@
 # blue-bear-v1
 
+<div align="center">
+
+
 <img width="360" height="360" alt="7f5ea74c-2b88-4206-8bb1-8f0c98711277" src="https://github.com/user-attachments/assets/ef9c307c-2c9f-4159-9d18-bac9d48fc420" />
 
 
@@ -22,6 +25,7 @@
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-Deployment-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/Iankulani/blue-bear-v1)
 [![GitLab CI](https://img.shields.io/badge/GitLab%20CI-Pipeline-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://github.com/Iankulani/blue-bear-v1)
 
+</div>
 
 Blue Bear V1 is a multi-platform cybersecurity software solution developed to support penetration testing, cybersecurity research, security assessments, and cyber drill simulations. Designed for cybersecurity professionals, ethical hackers, security researchers, system administrators, and educational institutions, Blue Bear provides a centralized command-execution environment that allows authorized users to interact with security tools and execute commands through multiple communication platforms.
 
