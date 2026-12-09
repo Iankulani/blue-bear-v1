@@ -1,0 +1,67 @@
+# ============================================
+# BLUE-BEAR-V1 - Docker Compose (Alpine)
+# ============================================
+version: "3.9"
+
+services:
+  blue-bear:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: blue-bear-v1:latest
+    container_name: blue-bear-v1
+    restart: unless-stopped
+
+    # Packet capture / raw sockets need these capabilities
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+      - SYS_NICE
+
+    # Host networking lets nmap/ping/scapy see real interfaces.
+    # Comment out if you need isolation.
+    network_mode: host
+
+    ports:
+      - "5000:5000"
+
+    environment:
+      - BLUE_BEAR_WEB_PORT=5000
+      - TZ=UTC
+      - PYTHONUNBUFFERED=1
+      # Optional: bot tokens (prefer secrets.yml / .env)
+      - DISCORD_TOKEN=${DISCORD_TOKEN:-}
+      - TELEGRAM_API_ID=${TELEGRAM_API_ID:-}
+      - TELEGRAM_API_HASH=${TELEGRAM_API_HASH:-}
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN:-}
+      - SLACK_BOT_TOKEN=${SLACK_BOT_TOKEN:-}
+      - SLACK_APP_TOKEN=${SLACK_APP_TOKEN:-}
+      - GOOGLE_CREDS_FILE=${GOOGLE_CREDS_FILE:-}
+
+    volumes:
+      - blue-bear-data:/app/.blue_bear_v1
+      - blue-bear-reports:/app/blue_bear_reports
+      # Mount host credentials if you have them
+      # - ./secrets:/app/secrets:ro
+
+    # For packet sniffing, run as root inside container
+    user: "0:0"
+
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  blue-bear-data:
+    driver: local
+  blue-bear-reports:
+    driver: local

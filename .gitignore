@@ -1,0 +1,37 @@
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Runtime data
+.blue_bear_v1/
+blue_bear_reports/
+*.db
+*.sqlite3
+*.log
+
+# Secrets
+secrets.yml
+.env
+.env.*
+!.env.example
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.flake8
+.coverage
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
